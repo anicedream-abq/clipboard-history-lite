@@ -41,3 +41,4 @@ node test.js
 ## License
 
 MIT — see [LICENSE](LICENSE).
+Built by [A Nice Dream](https://anicedream.org).
