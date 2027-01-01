@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Clipboard History Lite",
+  "version": "1.0.0",
+  "description": "Local clipboard history with search and one-click re-copy. No tracking, no cloud sync.",
+  "action": { "default_popup": "popup.html", "default_title": "Clipboard History Lite" },
+  "permissions": ["storage", "clipboardRead", "clipboardWrite"]
+}
